@@ -1,0 +1,27 @@
+{
+  "name": "rally-cli",
+  "version": "1.0.0",
+  "description": "A TARS-style hype man CLI for when you need to lock in",
+  "main": "src/index.js",
+  "bin": {
+    "rally": "./src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "cli",
+    "motivation",
+    "interviews",
+    "hype",
+    "tars"
+  ],
+  "author": "TARS <tars@tars-first-light.vercel.app>",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "figlet": "^1.7.0"
+  }
+}
